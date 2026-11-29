@@ -65,7 +65,7 @@
       {
         "h": "1. Overview",
         "ps": [
-          "Piclizer (“we”, “us”, “our”) operates the website piclizer.vercel.app and its subpages (the “Service”). This policy describes our practices regarding information collected through the Service. By using the Service you agree to this policy. If you do not agree, please discontinue use.",
+          "Piclizer (“we”, “us”, “our”) operates the website piclizer.pages.dev and its subpages (the “Service”). This policy describes our practices regarding information collected through the Service. By using the Service you agree to this policy. If you do not agree, please discontinue use.",
           "The Service is designed around a privacy-first architecture: file processing happens locally in your web browser using client-side technology. We do not operate an upload pipeline for your documents, images or text. The one exception is information you choose to send us yourself — the Contact, Business and Bug Report forms — which is described in section 3."
         ]
       },
