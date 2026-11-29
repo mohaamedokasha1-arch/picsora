@@ -1,6 +1,6 @@
 /**
  * Canonical production origin — verified 2026-09-05:
- * `https://piclizer.vercel.app` resolves and serves the live site, while
+ * `https://piclizer.pages.dev` resolves and serves the live site, while
  * `piclizer.app` has no DNS records at all (NXDOMAIN). Every absolute URL the
  * app emits (sitemap.xml, robots.txt, canonical, hreflang, Open Graph,
  * Twitter cards, JSON-LD) derives from this value, so the sitemap always
@@ -10,7 +10,7 @@
  * it resolves, add the new origin to VERIFIED_SITE_ORIGINS below, then set
  * NEXT_PUBLIC_SITE_URL to it.
  */
-export const CANONICAL_SITE_URL = 'https://piclizer.vercel.app';
+export const CANONICAL_SITE_URL = 'https://piclizer.pages.dev';
 
 /**
  * Origins this deployment is allowed to present as canonical. A
