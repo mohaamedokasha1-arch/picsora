@@ -117,7 +117,16 @@ export async function Footer() {
           <p className="text-xs text-muted-foreground">
             © {year} {t('common.siteName')}. {t('common.rightsReserved')}
           </p>
-          <LanguageSwitcher />
+          <div className="flex items-center gap-3">
+            <a
+              href="https://courseno.mohaamedokasha1.workers.dev"
+              className="text-xs text-muted-foreground transition-colors hover:text-foreground"
+              rel="noopener"
+            >
+              COURSENO — English Academy
+            </a>
+            <LanguageSwitcher />
+          </div>
         </div>
       </div>
     </footer>
